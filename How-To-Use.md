@@ -54,4 +54,4 @@ Se puede hacer uso también de [postman](https://www.getpostman.com/)para realiz
 |DELETE|https://pc-weatherprediction.herokuapp.com/weathers/delete/{ID}|ID E (1..3650)|
 |GET|https://pc-weatherprediction.herokuapp.com/weathers/maxRainFall|-|
 |GET|https://pc-weatherprediction.herokuapp.com/weathers/show/{ID}|ID E (1..3650)|
-|PUT|https://pc-weatherprediction.herokuapp.com/weathers/update/{id}|ID E (1..3650)|
+|PUT|https://pc-weatherprediction.herokuapp.com/weathers/update/|{id: 1,weather: normal, rainFall: 00.00}|
